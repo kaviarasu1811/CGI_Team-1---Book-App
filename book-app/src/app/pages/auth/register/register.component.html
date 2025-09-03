@@ -1,0 +1,37 @@
+<div class="register-container">
+  <h2>Register</h2>
+
+  <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+    <!-- Username -->
+    <div>
+      <label>Username</label>
+      <input formControlName="username" type="text" placeholder="Enter username" />
+    </div>
+
+    <!-- Password -->
+    <div>
+      <label>Password</label>
+      <input formControlName="password" type="password" placeholder="Enter password" />
+    </div>
+
+    <!-- Profile Image URL -->
+    <div>
+      <label>Profile Image URL (optional)</label>
+      <input formControlName="profileImageUrl" type="text" placeholder="https://example.com/avatar.png" />
+    </div>
+
+    <!-- Submit Button -->
+    <button type="submit" [disabled]="loading || registerForm.invalid">
+      {{ loading ? 'Registering...' : 'Register' }}
+    </button>
+  </form>
+
+  <!-- Messages -->
+  <div *ngIf="successMessage" class="success-message">{{ successMessage }}</div>
+  <div *ngIf="errorMessage" class="error-message">{{ errorMessage }}</div>
+
+  <p>
+      Already have an account?
+      <a routerLink="/login">Login here</a>
+  </p>
+</div>

@@ -1,0 +1,499 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\controllers\\recommendationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\controllers\\recommendationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\models\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\models\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\models\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\models\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\dtos\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\dtos\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\controllers\\favoritescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\controllers\\favoritescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\models\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\models\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\dtos\\favoritedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\dtos\\favoritedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\migrations\\20250829074048_four.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\migrations\\20250829074048_four.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\migrations\\20250828174006_abcd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\migrations\\20250828174006_abcd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\migrations\\20250828160026_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\migrations\\20250828160026_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\project 2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\project 2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\migrations\\20250828160934_abc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\migrations\\20250828160934_abc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\migrations\\20250829073051_three.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\migrations\\20250829073051_three.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|c:\\users\\aakas\\onedrive\\desktop\\project 1\\project 2\\project 2\\migrations\\20250829071314_two.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6EE9AC6-97E7-4373-9F78-04167A887991}|project 2\\project 2.csproj|solutionrelative:project 2\\migrations\\20250829071314_two.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RecommendationController.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\RecommendationController.cs",
+              "RelativeDocumentMoniker": "project 2\\Controllers\\RecommendationController.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\RecommendationController.cs",
+              "RelativeToolTip": "project 2\\Controllers\\RecommendationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:03:20.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SearchController.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\SearchController.cs",
+              "RelativeDocumentMoniker": "project 2\\Controllers\\SearchController.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\SearchController.cs",
+              "RelativeToolTip": "project 2\\Controllers\\SearchController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:02:18.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FavoritesController.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\FavoritesController.cs",
+              "RelativeDocumentMoniker": "project 2\\Controllers\\FavoritesController.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\FavoritesController.cs",
+              "RelativeToolTip": "project 2\\Controllers\\FavoritesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T17:39:29.596Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "project 2\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "project 2\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA+wEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:35:04.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthorDto.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Dtos\\AuthorDto.cs",
+              "RelativeDocumentMoniker": "project 2\\Dtos\\AuthorDto.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Dtos\\AuthorDto.cs",
+              "RelativeToolTip": "project 2\\Dtos\\AuthorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:24:48.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Program.cs",
+              "RelativeDocumentMoniker": "project 2\\Program.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Program.cs",
+              "RelativeToolTip": "project 2\\Program.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwFUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:47:52.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "project 2\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "project 2\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAkwEkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T17:38:51.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "project 2\\Models\\UserLoginDto.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\UserLoginDto.cs",
+              "RelativeToolTip": "project 2\\Models\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:21:02.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "project 2\\Dtos\\UserDto.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "project 2\\Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:25:25.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\UserRegisterDto.cs",
+              "RelativeDocumentMoniker": "project 2\\Models\\UserRegisterDto.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\UserRegisterDto.cs",
+              "RelativeToolTip": "project 2\\Models\\UserRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:19:40.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Favorite.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\Favorite.cs",
+              "RelativeDocumentMoniker": "project 2\\Models\\Favorite.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\Favorite.cs",
+              "RelativeToolTip": "project 2\\Models\\Favorite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T17:34:55.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FavoriteDto.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Dtos\\FavoriteDto.cs",
+              "RelativeDocumentMoniker": "project 2\\Dtos\\FavoriteDto.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Dtos\\FavoriteDto.cs",
+              "RelativeToolTip": "project 2\\Dtos\\FavoriteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:25:49.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250829074048_four.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250829074048_four.cs",
+              "RelativeDocumentMoniker": "project 2\\Migrations\\20250829074048_four.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250829074048_four.cs",
+              "RelativeToolTip": "project 2\\Migrations\\20250829074048_four.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:40:49.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "project 2\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "project 2\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwCEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T17:37:52.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250829073051_three.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250829073051_three.cs",
+              "RelativeDocumentMoniker": "project 2\\Migrations\\20250829073051_three.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250829073051_three.cs",
+              "RelativeToolTip": "project 2\\Migrations\\20250829073051_three.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:30:51.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "project 2\\Controllers\\AuthorsController.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "project 2\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowCgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T17:38:28.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BookDto.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Dtos\\BookDto.cs",
+              "RelativeDocumentMoniker": "project 2\\Dtos\\BookDto.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Dtos\\BookDto.cs",
+              "RelativeToolTip": "project 2\\Dtos\\BookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:25:08.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20250829071314_two.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250829071314_two.cs",
+              "RelativeDocumentMoniker": "project 2\\Migrations\\20250829071314_two.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250829071314_two.cs",
+              "RelativeToolTip": "project 2\\Migrations\\20250829071314_two.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:13:14.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "project 2\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\Book.cs",
+              "RelativeToolTip": "project 2\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T17:34:12.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "project 2\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\Author.cs",
+              "RelativeToolTip": "project 2\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T17:34:36.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250828174006_abcd.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250828174006_abcd.cs",
+              "RelativeDocumentMoniker": "project 2\\Migrations\\20250828174006_abcd.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250828174006_abcd.cs",
+              "RelativeToolTip": "project 2\\Migrations\\20250828174006_abcd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T17:40:06.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "project 2\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Models\\User.cs",
+              "RelativeToolTip": "project 2\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:16:41.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20250828160934_abc.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250828160934_abc.cs",
+              "RelativeDocumentMoniker": "project 2\\Migrations\\20250828160934_abc.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250828160934_abc.cs",
+              "RelativeToolTip": "project 2\\Migrations\\20250828160934_abc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T16:09:34.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\appsettings.json",
+              "RelativeDocumentMoniker": "project 2\\appsettings.json",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\appsettings.json",
+              "RelativeToolTip": "project 2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-28T15:48:13.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "project 2\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "project 2\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:22:10.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250828160026_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250828160026_Initial.cs",
+              "RelativeDocumentMoniker": "project 2\\Migrations\\20250828160026_Initial.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Migrations\\20250828160026_Initial.cs",
+              "RelativeToolTip": "project 2\\Migrations\\20250828160026_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T16:00:27.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "project 2\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Services\\TokenService.cs",
+              "RelativeToolTip": "project 2\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:26:07.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "project 2\\Services\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\Services\\ITokenService.cs",
+              "RelativeToolTip": "project 2\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:24:07.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "project 2.csproj",
+              "DocumentMoniker": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\project 2.csproj",
+              "RelativeDocumentMoniker": "project 2\\project 2.csproj",
+              "ToolTip": "C:\\Users\\aakas\\OneDrive\\Desktop\\Project 1\\project 2\\project 2\\project 2.csproj",
+              "RelativeToolTip": "project 2\\project 2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-28T15:21:49.81Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 157,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
