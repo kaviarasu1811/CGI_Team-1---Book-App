@@ -1,0 +1,35 @@
+<div class="recommendations-container">
+  <h2>📖 Book Recommendations</h2>
+
+  <!-- Search box -->
+  <div class="search-box">
+    <input
+      type="text"
+      [(ngModel)]="query"
+      placeholder="Search for books..."
+    />
+    <button (click)="onSearch()" [disabled]="loading">Search</button>
+  </div>
+
+  <!-- Loading -->
+  <div *ngIf="loading" class="loading">Loading recommendations...</div>
+
+  <!-- Error -->
+  <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+
+  <!-- Results -->
+  <div class="book-list">
+    <div class="book-card" *ngFor="let book of books">
+      <img
+        *ngIf="book.cover_i"
+        [src]="'https://covers.openlibrary.org/b/id/' + book.cover_i + '-M.jpg'"
+        alt="Book cover"
+      />
+      <div class="book-info">
+        <h3>{{ book.title }}</h3>
+        <p *ngIf="book.author_name">by {{ book.author_name.join(', ') }}</p>
+        <p *ngIf="book.first_publish_year">Published: {{ book.first_publish_year }}</p>
+      </div>
+    </div>
+  </div>
+</div>

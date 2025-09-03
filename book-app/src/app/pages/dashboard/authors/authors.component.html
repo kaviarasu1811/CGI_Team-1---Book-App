@@ -1,0 +1,6 @@
+<div *ngIf="loading">Loading authors...</div>
+<div *ngIf="!loading && authors.length === 0">No authors available.</div>
+
+<ul *ngIf="authors.length > 0">
+  <li *ngFor="let author of authors">{{ author.name }}</li>
+</ul>

@@ -1,0 +1,31 @@
+<div class="favorites">
+  <h2>⭐ Your Favorite Books</h2>
+
+  <!-- Case: Not logged in -->
+  <div *ngIf="!isLoggedIn()" class="login-prompt">
+    <p>You must be logged in to view your favorites.</p>
+    <button (click)="goToLogin()">🔑 Go to Login</button>
+  </div>
+
+  <!-- Case: Logged in -->
+  <div *ngIf="isLoggedIn()">
+    <div *ngIf="loading">Loading your favorites...</div>
+    <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+
+    <div class="card-container">
+      <div *ngFor="let fav of favorites" class="card">
+        <h3>{{ fav.bookTitle }}</h3>
+        <p>Book ID: {{ fav.bookId }}</p>
+
+        <button (click)="removeFavorite(fav.id)">❌ Remove</button>
+      </div>
+    </div>
+
+    <!-- Example: Add book manually (later integrate with search) -->
+    <div class="add-section">
+      <button (click)="addFavorite(101, 'Sample Book')">
+        ➕ Add "Sample Book"
+      </button>
+    </div>
+  </div>
+</div>

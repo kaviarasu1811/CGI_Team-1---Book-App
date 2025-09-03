@@ -1,0 +1,9 @@
+<div class="books-list">
+  <h2>📚 Available Books</h2>
+
+  <div *ngFor="let book of books" class="book-card">
+    <h3>{{ book.title }}</h3>
+    <p>👤 {{ book.author }}</p>
+    <button (click)="addToFavorites(book)">+ Add to Favorites</button>
+  </div>
+</div>
